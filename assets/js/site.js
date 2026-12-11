@@ -1,6 +1,6 @@
 /* LIM 2027 — shared header and footer.
    The menu follows the LIM 2026 site (with Summer School and Hotels from LIM 2025).
-   Edit it here once; every page picks it up. Works when opened straight from disk. */
+   Edit it here once; every page picks it up. Links use clean URLs (no .html), which GitHub Pages serves. */
 
 (function () {
   /* ---- EDIT THESE TWO LINES ONCE THEY ARE CONFIRMED ---- */
@@ -9,33 +9,34 @@
   /* ------------------------------------------------------ */
 
   var NAV = [
-    { href: "index.html", label: "Home", sub: [
-      { href: "index.html", label: "Home" },
-      { href: "archive.html", label: "Archive" }
+    { href: "./", label: "Home", sub: [
+      { href: "./", label: "Home" },
+      { href: "archive", label: "Archive" }
     ]},
-    { href: "committee.html", label: "Committee" },
-    { href: "registration.html", label: "Registration", sub: [
-      { href: "registration.html", label: "Registration" },
-      { href: "visa-information.html", label: "Visa Information" }
+    { href: "committee", label: "Committee" },
+    { href: "registration", label: "Registration", sub: [
+      { href: "registration", label: "Registration" },
+      { href: "visa-information", label: "Visa Information" }
     ]},
-    { href: "submission.html", label: "Submission" },
-    { href: "programme.html", label: "Programme", sub: [
-      { href: "programme.html", label: "Programme" },
-      { href: "summer-school.html", label: "Summer School" },
-      { href: "keynote-speakers.html", label: "Keynote Speakers" },
-      { href: "focal-speakers.html", label: "Focal Speakers" },
-      { href: "posters.html", label: "Posters" }
+    { href: "submission", label: "Submission" },
+    { href: "programme", label: "Programme", sub: [
+      { href: "programme", label: "Programme" },
+      { href: "summer-school", label: "Summer School" },
+      { href: "keynote-speakers", label: "Keynote Speakers" },
+      { href: "focal-speakers", label: "Focal Speakers" },
+      { href: "posters", label: "Posters" }
     ]},
-    { href: "venue.html", label: "Venue", sub: [
-      { href: "venue.html", label: "Venue" },
-      { href: "hotels.html", label: "Hotels" }
+    { href: "venue", label: "Venue", sub: [
+      { href: "venue", label: "Venue" },
+      { href: "hotels", label: "Hotels" }
     ]},
-    { href: "sponsorship.html", label: "Sponsorship" },
-    { href: "sponsors.html", label: "Sponsors" },
-    { href: "contacts.html", label: "Contacts" }
+    { href: "sponsorship", label: "Sponsorship" },
+    { href: "sponsors", label: "Sponsors" },
+    { href: "contacts", label: "Contacts" }
   ];
 
-  var here = location.pathname.split("/").pop() || "index.html";
+  var here = location.pathname.split("/").pop().replace(/\.html$/, "") || "./";
+  if (here === "index") here = "./";
 
   function link(item, extraClass) {
     var current = item.href === here ? ' aria-current="page"' : "";
@@ -56,7 +57,7 @@
     '<div class="draft-bar">DRAFT for committee review. Highlighted <span class="tbc">[TBC]</span> items are placeholders.</div>' +
     '<header class="site-header">' +
       '<div class="container header-inner">' +
-        '<a class="brand" href="index.html"><span class="brand-mark">LIM 2027</span></a>' +
+        '<a class="brand" href="./"><span class="brand-mark">LIM 2027</span></a>' +
         '<button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>' +
         '<nav class="main-nav" id="main-nav" aria-label="Main"><ul>' + links + "</ul></nav>" +
       "</div>" +
