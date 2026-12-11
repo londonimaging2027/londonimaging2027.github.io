@@ -4,10 +4,12 @@
    theme banner, "Important dates" side box. */
 
 :root {
-  --navy: #0b2545;
-  --blue: #1a5fb4;
-  --blue-light: #e8f0fb;
-  --accent: #e07a1f;          /* warm accent for buttons and highlights */
+  --brand: #a3165a;           /* LIM 2027 magenta: header, banner, headings */
+  --brand-dark: #7d0f44;
+  --navy: #161a45;            /* deep ink: circle, footer, table heads */
+  --blue: #a3165a;            /* links and buttons follow the brand colour */
+  --blue-light: #fbe9f1;
+  --accent: #161a45;
   --text: #1d1d1f;
   --muted: #5a6270;
   --line: #dde3ec;
@@ -171,9 +173,9 @@ img { max-width: 100%; display: block; }
   margin: 0 8px 8px 0;
 }
 .btn-primary { background: var(--accent); color: #fff; }
-.btn-primary:hover { background: #c4660f; color: #fff; }
+.btn-primary:hover { background: var(--brand); color: #fff; }
 .btn-blue { background: var(--blue); color: #fff; }
-.btn-blue:hover { background: var(--navy); color: #fff; }
+.btn-blue:hover { background: var(--brand-dark); color: #fff; }
 .btn[aria-disabled="true"] { opacity: .6; cursor: not-allowed; }
 
 /* ---------- Layout ---------- */
@@ -313,3 +315,79 @@ tbody tr:nth-child(even) { background: var(--bg-soft); }
 }
 
 .footer-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 12px !important; }
+
+
+/* ---------- v3: LIM 2027 "Perceptual Imaging" look ----------
+   Layout follows LIM 2026 (coloured menu bar, bold title banner with a
+   circular visual on the right), in LIM 2027's own colours. */
+.site-header { background: var(--brand); box-shadow: none; border-bottom: 1px solid rgba(255,255,255,.35); }
+.main-nav a { font-weight: 600; }
+.main-nav a[aria-current="page"], .main-nav a.active-parent { background: var(--brand-dark); }
+.site-header .main-nav .sub a[aria-current="page"] { background: var(--blue-light); color: var(--brand-dark); }
+.brand-mark { font-family: var(--display); }
+
+:root { --display: "Avenir Next Condensed", "Arial Narrow", "Roboto Condensed", var(--font); }
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--brand);
+  padding: 0;
+  min-height: 460px;
+  display: flex;
+}
+.hero-inner { position: relative; z-index: 2; display: flex; width: 100%; }
+.hero-text {
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: 44px 0 40px; max-width: 62%;
+}
+.hero h1 {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(2.2rem, 5.4vw, 4.2rem);
+  line-height: 1.02;
+  letter-spacing: -.01em;
+  margin: 0 0 48px;
+}
+.hero-when { font-family: var(--display); font-weight: 700; font-size: clamp(1.4rem, 2.6vw, 2.1rem); margin: 0; line-height: 1.1; }
+.hero-where { font-family: var(--display); font-size: clamp(1.2rem, 2.3vw, 1.85rem); margin: 4px 0 0; line-height: 1.15; }
+
+/* Circular visual: an iris built from the hue circle */
+.hero-art {
+  position: absolute; z-index: 1;
+  width: 520px; height: 520px; right: -60px; top: 50px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, #23285e 0%, var(--navy) 65%);
+  display: flex; align-items: center; justify-content: center;
+}
+.iris {
+  position: relative;
+  width: 64%; height: 64%; border-radius: 50%;
+  background:
+    repeating-conic-gradient(rgba(22,26,69,.28) 0deg 1.2deg, transparent 1.2deg 5deg),
+    radial-gradient(circle, transparent 30%, rgba(22,26,69,.0) 31%, rgba(22,26,69,.55) 100%),
+    conic-gradient(from 0deg, #ff3b3b, #ffb000, #f2ff3a, #36e27a, #19d3e6, #3a6bff, #9b3bff, #ff3bd0, #ff3b3b);
+  box-shadow: 0 0 60px rgba(255,255,255,.12), inset 0 0 0 6px rgba(22,26,69,.65);
+}
+.pupil {
+  position: absolute; inset: 31%; border-radius: 50%;
+  background: radial-gradient(circle at 38% 34%, #3a3f7a 0 8%, #0b0d26 9% 100%);
+  box-shadow: 0 0 0 3px rgba(255,255,255,.08);
+}
+.pupil::after {
+  content: ""; position: absolute; width: 22%; height: 22%; left: 22%; top: 18%;
+  border-radius: 50%; background: rgba(255,255,255,.85);
+}
+
+@media (max-width: 860px) {
+  .hero { min-height: 0; }
+  .hero-text { max-width: 100%; padding-bottom: 210px; }
+  .hero-art { width: 300px; height: 300px; right: -50px; top: auto; bottom: -70px; }
+}
+
+/* Sub-page banners and headings in the brand colour, as LIM 2026 used its own */
+.page-banner { background: var(--brand); }
+.page-banner h1 { font-family: var(--display); font-weight: 700; font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
+h2 { color: var(--brand); border-bottom-color: #e7d3dd; }
+h3 { color: var(--navy); }
+.speaker .photo { border-color: #e8bfd2; }

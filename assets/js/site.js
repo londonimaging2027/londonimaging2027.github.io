@@ -1,5 +1,5 @@
 /* LIM 2027 — shared header and footer.
-   The menu follows the LIM 2026 site (with Summer School and Hotels from LIM 2025).
+   The menu is identical to the LIM 2026 site.
    Edit it here once; every page picks it up. Links use clean URLs (no .html), which GitHub Pages serves. */
 
 (function () {
@@ -18,18 +18,14 @@
       { href: "registration", label: "Registration" },
       { href: "visa-information", label: "Visa Information" }
     ]},
-    { href: "submission", label: "Submission" },
+    { href: "posters-submission", label: "Posters Submission" },
     { href: "programme", label: "Programme", sub: [
       { href: "programme", label: "Programme" },
-      { href: "summer-school", label: "Summer School" },
       { href: "keynote-speakers", label: "Keynote Speakers" },
       { href: "focal-speakers", label: "Focal Speakers" },
       { href: "posters", label: "Posters" }
     ]},
-    { href: "venue", label: "Venue", sub: [
-      { href: "venue", label: "Venue" },
-      { href: "hotels", label: "Hotels" }
-    ]},
+    { href: "venue", label: "Venue" },
     { href: "sponsorship", label: "Sponsorship" },
     { href: "sponsors", label: "Sponsors" },
     { href: "contacts", label: "Contacts" }
