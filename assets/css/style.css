@@ -391,3 +391,5 @@ tbody tr:nth-child(even) { background: var(--bg-soft); }
 h2 { color: var(--brand); border-bottom-color: #e7d3dd; }
 h3 { color: var(--navy); }
 .speaker .photo { border-color: #e8bfd2; }
+
+.hero-art img { width: 86%; height: 86%; }
