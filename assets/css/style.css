@@ -393,3 +393,25 @@ h3 { color: var(--navy); }
 .speaker .photo { border-color: #e8bfd2; }
 
 .hero-art img { width: 86%; height: 86%; }
+
+/* v4: keep banner balanced at every width */
+.hero-text { max-width: 56%; }
+.hero-art {
+  width: min(520px, 44vw); height: min(520px, 44vw);
+  right: calc(max(0px, (100vw - var(--max)) / 2) - 40px);
+  top: 50%; transform: translateY(-42%);
+}
+.main-nav a { padding: 8px 9px; font-size: .88rem; }
+@media (max-width: 1150px) {
+  .nav-toggle { display: block; }
+  .main-nav { display: none; width: 100%; }
+  .main-nav.open { display: block; }
+  .header-inner { flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; }
+  .main-nav ul { flex-direction: column; padding-bottom: 10px; }
+  .main-nav .sub { display: flex; position: static; box-shadow: none; border: 0; background: transparent; padding: 0 0 0 16px; }
+  .main-nav .sub a { color: #f3d6e3; }
+}
+@media (max-width: 860px) {
+  .hero-text { max-width: 100%; }
+  .hero-art { width: 300px; height: 300px; right: -50px; top: auto; bottom: -70px; transform: none; }
+}
