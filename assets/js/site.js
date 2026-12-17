@@ -18,7 +18,7 @@
       { href: "registration", label: "Registration" },
       { href: "visa-information", label: "Visa Information" }
     ]},
-    { href: "posters-submission", label: "Posters Submission" },
+    { href: "submission", label: "Submission" },
     { href: "programme", label: "Programme", sub: [
       { href: "programme", label: "Programme" },
       { href: "keynote-speakers", label: "Keynote Speakers" },
