@@ -38,7 +38,7 @@
     .banner {
       position: relative; overflow: hidden;
       background: var(--brand); color: #fff;
-      padding: 8mm 14mm 7mm; flex-shrink: 0;
+      padding: 6mm 14mm 5mm; flex-shrink: 0;
     }
     .banner .art {
       position: absolute; width: 84mm; height: 84mm; right: -12mm; top: -6mm;
@@ -49,28 +49,28 @@
     .banner .txt { position: relative; z-index: 1; max-width: 62%; }
     .kicker {
       font-family: var(--display); font-weight: 700; text-transform: uppercase;
-      letter-spacing: .14em; font-size: 10.5pt; margin: 0 0 4mm; opacity: .9;
+      letter-spacing: .14em; font-size: 10.5pt; margin: 0 0 3mm; opacity: .9;
     }
     h1 {
       font-family: var(--display); font-weight: 700;
-      font-size: 27pt; line-height: 1.02; margin: 0 0 4mm; letter-spacing: -.01em;
+      font-size: 26pt; line-height: 1.02; margin: 0 0 3mm; letter-spacing: -.01em;
     }
     .when { font-family: var(--display); font-weight: 700; font-size: 16pt; margin: 0; line-height: 1.15; }
     .where { font-family: var(--display); font-size: 13pt; margin: 1mm 0 0; line-height: 1.2; }
 
     /* Body */
     .body {
-      flex: 1; padding: 5.5mm 14mm 4mm;
+      flex: 1; padding: 5mm 14mm 3mm;
       display: grid; grid-template-columns: 1fr 54mm; gap: 7mm;
-      font-size: 8.7pt;
+      font-size: 8.2pt;
     }
     h2 {
       font-family: var(--display); font-weight: 700; color: var(--brand);
       font-size: 13pt; margin: 0 0 2mm; line-height: 1.15;
     }
-    .main section + section { margin-top: 3mm; }
+    .main section + section { margin-top: 2.5mm; }
     p { margin: 0 0 2mm; }
-    .lead { font-size: 9.6pt; }
+    .lead { font-size: 9pt; }
     ul.topics { margin: 0 0 2mm; padding: 0; list-style: none; }
     ul.topics li { margin: 0 0 1.1mm; padding-left: 3.5mm; position: relative; }
     ul.topics li::before {
@@ -81,7 +81,7 @@
     .note { color: var(--muted); font-style: italic; }
 
     /* Side column */
-    .side { display: flex; flex-direction: column; gap: 4mm; }
+    .side { display: flex; flex-direction: column; gap: 3mm; }
     .box { background: var(--soft); border-left: 1.2mm solid var(--brand); padding: 3mm 3.5mm; }
     .box h2 { font-size: 12pt; }
     .box p:last-child { margin-bottom: 0; }
@@ -107,9 +107,11 @@
       padding: 3.5mm 14mm; flex-shrink: 0; display: flex; justify-content: space-between; align-items: center; gap: 6mm;
     }
     .foot a { color: #fff; }
+    .committee { margin: 2mm 0 0; }
+    .committee .role { display: inline; margin-right: 1.5mm; font-size: 8pt; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
     .sponsor { padding: 0 3.5mm; }
     .sponsor .role { display: block; font-size: 8pt; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 1mm; }
-    .sponsor img { width: 30mm; height: 30mm; display: block; margin-left: -2mm; }
+    .sponsor img { width: 24mm; height: 24mm; display: block; margin-left: -2mm; }
 
     .draft { background: #fff4d6; color: #7a5300; text-align: center; font-size: 13px; padding: 6px 12px; border-bottom: 1px solid #f0d98a; }
     @media print {
@@ -128,7 +130,7 @@
   </style>
 </head>
 <body>
-<div class="draft">DRAFT for committee review. Dates and paper format to be confirmed. <a href="assets/docs/LIM2027-Call-for-Papers.pdf">Download PDF</a></div>
+<div class="draft">DRAFT for committee review. Page limit, review type and camera-ready deadline to be confirmed. <a href="assets/docs/LIM2027-Call-for-Papers.pdf">Download PDF</a></div>
 <div class="sheet">
 
   <header class="banner">
@@ -163,18 +165,20 @@
 
       <section>
         <h2>Submission</h2>
-        <p><strong>Papers</strong> are a maximum of 4 pages, excluding references.</p>
-        <p><strong>Posters:</strong> ongoing or late-stage research on the topics above may be submitted as a one-page abstract. Selected posters will be showcased during the conference.</p>
+        <p><strong>Papers</strong> must be prepared with the IOP Publishing <a href="https://publishingsupport.iopscience.iop.org/questions/templates-and-guidelines-for-proceedings-papers/">Word or LaTeX templates for proceedings papers</a>. Accepted papers will be published in the conference proceedings by IOP Publishing.</p>
+        <p><strong>Posters:</strong> ongoing or late-stage research on the topics above may be submitted as a one-page abstract. Selected posters will be showcased during the conference, and accepted poster abstracts will be published.</p>
         <p>Papers and poster abstracts are submitted through Microsoft CMT: <a href="https://cmt3.research.microsoft.com/LIM2027/">cmt3.research.microsoft.com/LIM2027</a></p>
       </section>
 
       <section>
-        <h2>Chairs</h2>
+        <h2>Organising Committee</h2>
         <ul class="people">
           <li><span class="role">Conference Chairs</span>Dimitris Mylonas<br>Jean-Baptiste Thomas</li>
           <li><span class="role">General Chairs</span>Graham Finlayson<br>Javier Vazquez-Corral</li>
           <li><span class="role">Local Arrangements &amp; Sponsorship</span>Alexandra Psarrou<br>Sophie Triantaphillidou</li>
         </ul>
+        <p class="committee"><span class="role">Steering Committee</span>Martin Gouch, Sophie Jost, Chaker Larabi, Derya Akkaynak, Sony George, Susanne Klein</p>
+        <p class="committee"><span class="role">Web</span>Rafique Ahmed</p>
       </section>
     </div>
 
@@ -182,8 +186,8 @@
       <div class="box">
         <h2>Important dates</h2>
         <table class="dates">
-          <tr><td>Paper submission</td><td>April 2027</td></tr>
-          <tr><td>Notification</td><td>May 2027</td></tr>
+          <tr><td>Paper and poster abstract submission</td><td>12 April 2027, 23:59 AoE</td></tr>
+          <tr><td>Notification of acceptance</td><td>17 May 2027</td></tr>
           <tr><td>Summer school</td><td>21 June 2027</td></tr>
           <tr><td>Technical sessions</td><td>22–23 June 2027</td></tr>
         </table>
@@ -193,7 +197,11 @@
       <div class="box">
         <h2>Format</h2>
         <p>A one-day summer school, then two days of technical sessions with keynotes, orals and posters. LIM 2027 is in person; presenters are expected to attend unless there are exceptional circumstances.</p>
-        <p>Students who are first author on a paper related in part to colour can apply for a bursary by emailing the conference when they submit.</p>
+      </div>
+
+      <div class="box">
+        <h2>Keynote</h2>
+        <p><strong>Andrew Stockman</strong><br>Cone Fundamentals, Individual CMFs and New Display Application</p>
       </div>
 
       <div class="box">
