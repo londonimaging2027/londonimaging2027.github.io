@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Call for Papers | LIM 2027</title>
+  <style>
+    :root {
+      --brand: #a3165a;
+      --navy: #161a45;
+      --text: #1d1d1f;
+      --muted: #5a6270;
+      --line: #e6dbe1;
+      --soft: #fbf3f7;
+      --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --display: "Avenir Next Condensed", "Arial Narrow", "Roboto Condensed", var(--font);
+    }
+    @page { size: A4; margin: 0; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      font-family: var(--font);
+      color: var(--text);
+      background: #e9e7ea;
+      line-height: 1.36;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    }
+    a { color: var(--brand); text-decoration: none; }
+
+    .sheet {
+      width: 210mm; min-height: 297mm;
+      margin: 24px auto; background: #fff;
+      box-shadow: 0 4px 24px rgba(0,0,0,.12);
+      display: flex; flex-direction: column;
+    }
+
+    /* Banner */
+    .banner {
+      position: relative; overflow: hidden;
+      background: var(--brand); color: #fff;
+      padding: 8mm 14mm 7mm; flex-shrink: 0;
+    }
+    .banner .art {
+      position: absolute; width: 84mm; height: 84mm; right: -12mm; top: -6mm;
+      border-radius: 50%;
+      background: radial-gradient(circle at 40% 35%, #23285e 0%, var(--navy) 65%);
+    }
+    .banner .art img { width: 100%; height: 100%; display: block; }
+    .banner .txt { position: relative; z-index: 1; max-width: 62%; }
+    .kicker {
+      font-family: var(--display); font-weight: 700; text-transform: uppercase;
+      letter-spacing: .14em; font-size: 10.5pt; margin: 0 0 4mm; opacity: .9;
+    }
+    h1 {
+      font-family: var(--display); font-weight: 700;
+      font-size: 27pt; line-height: 1.02; margin: 0 0 4mm; letter-spacing: -.01em;
+    }
+    .when { font-family: var(--display); font-weight: 700; font-size: 16pt; margin: 0; line-height: 1.15; }
+    .where { font-family: var(--display); font-size: 13pt; margin: 1mm 0 0; line-height: 1.2; }
+
+    /* Body */
+    .body {
+      flex: 1; padding: 5.5mm 14mm 4mm;
+      display: grid; grid-template-columns: 1fr 54mm; gap: 7mm;
+      font-size: 8.7pt;
+    }
+    h2 {
+      font-family: var(--display); font-weight: 700; color: var(--brand);
+      font-size: 13pt; margin: 0 0 2mm; line-height: 1.15;
+    }
+    .main section + section { margin-top: 3mm; }
+    p { margin: 0 0 2mm; }
+    .lead { font-size: 9.6pt; }
+    ul.topics { margin: 0 0 2mm; padding: 0; list-style: none; }
+    ul.topics li { margin: 0 0 1.1mm; padding-left: 3.5mm; position: relative; }
+    ul.topics li::before {
+      content: ""; position: absolute; left: 0; top: .5em;
+      width: 1.6mm; height: 1.6mm; border-radius: 50%; background: var(--brand);
+    }
+    ul.topics strong { color: var(--navy); }
+    .note { color: var(--muted); font-style: italic; }
+
+    /* Side column */
+    .side { display: flex; flex-direction: column; gap: 4mm; }
+    .box { background: var(--soft); border-left: 1.2mm solid var(--brand); padding: 3mm 3.5mm; }
+    .box h2 { font-size: 12pt; }
+    .box p:last-child { margin-bottom: 0; }
+    .dates { width: 100%; border-collapse: collapse; }
+    .dates td { padding: 1.2mm 0; vertical-align: top; border-bottom: .3mm solid var(--line); }
+    .dates tr:last-child td { border-bottom: 0; }
+    .dates td:first-child { color: var(--muted); padding-right: 2mm; }
+    .dates td:last-child { font-weight: 600; text-align: right; }
+    .dates td { display: block; text-align: left !important; padding: 0; border: 0; }
+    .dates tr { display: block; padding: 1.1mm 0; border-bottom: .3mm solid var(--line); }
+    .dates tr:last-child { border-bottom: 0; }
+    .people { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+    .people li { margin: 0; }
+    .people .role { display: block; font-size: 8pt; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+    .cta {
+      display: block; background: var(--navy); color: #fff; text-align: center;
+      padding: 2.5mm 3mm; border-radius: 1.5mm; font-weight: 600; margin-top: 2mm;
+    }
+
+    /* Footer */
+    .foot {
+      background: var(--navy); color: #fff; font-size: 8.8pt;
+      padding: 3.5mm 14mm; flex-shrink: 0; display: flex; justify-content: space-between; align-items: center; gap: 6mm;
+    }
+    .foot a { color: #fff; }
+    .sponsor { padding: 0 3.5mm; }
+    .sponsor .role { display: block; font-size: 8pt; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 1mm; }
+    .sponsor img { width: 30mm; height: 30mm; display: block; margin-left: -2mm; }
+
+    .draft { background: #fff4d6; color: #7a5300; text-align: center; font-size: 13px; padding: 6px 12px; border-bottom: 1px solid #f0d98a; }
+    @media print {
+      .draft { display: none; }
+      body { background: #fff; }
+      .sheet { margin: 0; box-shadow: none; height: 297mm; overflow: hidden; }
+    }
+    @media screen and (max-width: 820px) {
+      .sheet { width: auto; min-height: 0; margin: 0; }
+      .banner .txt { max-width: 100%; }
+      .banner .art { opacity: .35; }
+      h1 { font-size: 26pt; }
+      .body { grid-template-columns: 1fr; font-size: 11pt; }
+      .foot { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+<div class="draft">DRAFT for committee review. Dates and paper format to be confirmed. <a href="assets/docs/LIM2027-Call-for-Papers.pdf">Download PDF</a></div>
+<div class="sheet">
+
+  <header class="banner">
+    <div class="art" aria-hidden="true"><img src="assets/img/iris.svg" alt=""></div>
+    <div class="txt">
+      <p class="kicker">LIM 2027 · Call for Papers and Posters</p>
+      <h1>London Imaging Meeting:<br>Perceptual Imaging</h1>
+      <p class="when">21–23 June 2027</p>
+      <p class="where">University of Westminster, London, UK</p>
+    </div>
+  </header>
+
+  <main class="body">
+    <div class="main">
+      <section>
+        <p class="lead">The London Imaging Meeting (LIM) is an annual topic-based conference. LIM 2027 highlights research where the human observer is part of the imaging system: how images are captured, processed, reproduced and evaluated so that they match how people actually see, describe and judge colour, material, space and quality.</p>
+        <p>We encourage submissions that bridge vision science, imaging engineering and the wider sciences, connect psychophysical evidence with models, and treat perceptual validity as a measurable goal.</p>
+      </section>
+
+      <section>
+        <h2>Topics</h2>
+        <p>Work across the imaging pipeline where perception shapes design or evaluation. Topics include, but are not limited to:</p>
+        <ul class="topics">
+          <li><strong>Models of Human Vision.</strong> Cone fundamentals and physiological models, psychophysical methods, contrast sensitivity, computational models of visual processing, comparing machine and human perception, ageing and vision, individual differences, vision deficiencies, visual masking, depth and motion perception.</li>
+          <li><strong>Colour Imaging.</strong> Colour appearance models, colour difference and uniform colour spaces, colour constancy and illuminant estimation, colour management and gamut mapping, colour categorisation, naming and cross-cultural differences.</li>
+          <li><strong>Perceptual Image Acquisition and Quality.</strong> Camera characterisation, spectral and multispectral imaging, image quality assessment, HDR, tone mapping, perceptually optimised compression.</li>
+          <li><strong>Film, Special Effects and Immersive.</strong> AR/VR/XR, display calibration and characterisation, foveated and gaze-contingent rendering, visual comfort, colour grading, perceptual realism in VFX and virtual production.</li>
+          <li><strong>Material, Surface and Object Appearance.</strong> Gloss, translucency and texture, illumination and shadows, print and appearance reproduction, cultural heritage and digitisation.</li>
+        </ul>
+        <p class="note">While we recognise the growing role of machine learning and computational methods, submissions should emphasise perceptual validity, ideally evidenced by human data, rather than purely algorithmic or black-box performance.</p>
+      </section>
+
+      <section>
+        <h2>Submission</h2>
+        <p><strong>Papers</strong> are a maximum of 4 pages, excluding references.</p>
+        <p><strong>Posters:</strong> ongoing or late-stage research on the topics above may be submitted as a one-page abstract. Selected posters will be showcased during the conference.</p>
+        <p>Papers and poster abstracts are submitted through Microsoft CMT: <a href="https://cmt3.research.microsoft.com/LIM2027/">cmt3.research.microsoft.com/LIM2027</a></p>
+      </section>
+
+      <section>
+        <h2>Chairs</h2>
+        <ul class="people">
+          <li><span class="role">Conference Chairs</span>Dimitris Mylonas<br>Jean-Baptiste Thomas</li>
+          <li><span class="role">General Chairs</span>Graham Finlayson<br>Javier Vazquez-Corral</li>
+          <li><span class="role">Local Arrangements &amp; Sponsorship</span>Alexandra Psarrou<br>Sophie Triantaphillidou</li>
+        </ul>
+      </section>
+    </div>
+
+    <aside class="side">
+      <div class="box">
+        <h2>Important dates</h2>
+        <table class="dates">
+          <tr><td>Paper submission</td><td>April 2027</td></tr>
+          <tr><td>Notification</td><td>May 2027</td></tr>
+          <tr><td>Summer school</td><td>21 June 2027</td></tr>
+          <tr><td>Technical sessions</td><td>22–23 June 2027</td></tr>
+        </table>
+        <a class="cta" href="https://cmt3.research.microsoft.com/LIM2027/">Submit via CMT</a>
+      </div>
+
+      <div class="box">
+        <h2>Format</h2>
+        <p>A one-day summer school, then two days of technical sessions with keynotes, orals and posters. LIM 2027 is in person; presenters are expected to attend unless there are exceptional circumstances.</p>
+        <p>Students who are first author on a paper related in part to colour can apply for a bursary by emailing the conference when they submit.</p>
+      </div>
+
+      <div class="box">
+        <h2>Venue</h2>
+        <p>Cayley Building<br>University of Westminster<br>309 Regent Street<br>London W1B 2HW</p>
+      </div>
+      <div class="sponsor">
+        <span class="role">Sponsored by</span>
+        <a href="https://rps.org/"><img src="assets/img/sponsors/rps.svg" alt="The Royal Photographic Society"></a>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="foot">
+    <div>
+      <a href="https://londonimaging2027.github.io">londonimaging2027.github.io</a><br>
+      <a href="mailto:londonimaging2027@gmail.com">londonimaging2027@gmail.com</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
