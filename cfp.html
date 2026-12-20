@@ -41,11 +41,12 @@
       padding: 6mm 14mm 5mm; flex-shrink: 0;
     }
     .banner .art {
-      position: absolute; width: 84mm; height: 84mm; right: -12mm; top: -6mm;
+      position: absolute; width: 66mm; height: 66mm; right: -10mm; top: 50%; transform: translateY(-50%);
+      display: flex; align-items: center; justify-content: center;
       border-radius: 50%;
       background: radial-gradient(circle at 40% 35%, #23285e 0%, var(--navy) 65%);
     }
-    .banner .art img { width: 100%; height: 100%; display: block; }
+    .banner .art img { width: 86%; height: 86%; display: block; }
     .banner .txt { position: relative; z-index: 1; max-width: 62%; }
     .kicker {
       font-family: var(--display); font-weight: 700; text-transform: uppercase;
