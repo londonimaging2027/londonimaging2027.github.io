@@ -53,7 +53,7 @@
     '<div class="draft-bar">DRAFT for committee review. Highlighted <span class="tbc">[TBC]</span> items are placeholders.</div>' +
     '<header class="site-header">' +
       '<div class="container header-inner">' +
-        '<a class="brand" href="./"><span class="brand-mark">LIM 2027</span></a>' +
+        '<a class="brand" href="./"><img class="brand-logo" src="assets/img/LiM-2027-perceptual-white.svg" alt="LiM 2027 – Perceptual Imaging"></a>' +
         '<button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>' +
         '<nav class="main-nav" id="main-nav" aria-label="Main"><ul>' + links + "</ul></nav>" +
       "</div>" +

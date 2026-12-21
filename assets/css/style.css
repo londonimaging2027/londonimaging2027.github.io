@@ -340,6 +340,8 @@ tbody tr:nth-child(even) { background: var(--bg-soft); }
 .main-nav a[aria-current="page"], .main-nav a.active-parent { background: var(--brand-dark); }
 .site-header .main-nav .sub a[aria-current="page"] { background: var(--blue-light); color: var(--brand-dark); }
 .brand-mark { font-family: var(--display); }
+.brand { align-items: center; }
+.brand-logo { height: 58px; width: auto; display: block; padding: 5px 0; }
 
 :root { --display: "Avenir Next Condensed", "Arial Narrow", "Roboto Condensed", var(--font); }
 
